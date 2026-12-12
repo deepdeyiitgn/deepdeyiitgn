@@ -168,38 +168,38 @@ I am building a path to the IIT dream not only through hard work and consistency
 
 <h3>🎧 Now Playing</h3>
 
-<a href="https://deep.qlynk.me/nowplaying">
-  <img src="https://deep.qlynk.me/nowplaying/github" alt="Deep Dey — Now Playing">
+<a href="https://deepdey.pages.dev/nowplaying">
+  <img src="https://deepdey.pages.dev/nowplaying/github" alt="Deep Dey — Now Playing">
 </a>
 
 <h3>🩷 Last Played Songs</h3>
 
-<a href="https://deep.qlynk.me/last-played">
-  <img src="https://deep.qlynk.me/last-played/github" alt="Deep Dey — Last Played Songs">
+<a href="https://deepdey.pages.dev/last-played">
+  <img src="https://deepdey.pages.dev/last-played/github" alt="Deep Dey — Last Played Songs">
 </a>
 
 <h3>🔥 Top Songs</h3>
 
-<a href="https://deep.qlynk.me/top-song">
-  <img src="https://deep.qlynk.me/top-song/github" alt="Deep Dey — Top Songs">
+<a href="https://deepdey.pages.dev/top-song">
+  <img src="https://deepdey.pages.dev/top-song/github" alt="Deep Dey — Top Songs">
 </a>
 
 <h3>🎤 Top Artists</h3>
 
-<a href="https://deep.qlynk.me/top-artist">
-  <img src="https://deep.qlynk.me/top-artist/github" alt="Deep Dey — Top Artists">
+<a href="https://deepdey.pages.dev/top-artist">
+  <img src="https://deepdey.pages.dev/top-artist/github" alt="Deep Dey — Top Artists">
 </a>
 
 <h3>📊 Spotify Overview</h3>
 
-<a href="https://deep.qlynk.me/spotify-overview">
-  <img src="https://deep.qlynk.me/spotify-overview/github" alt="Deep Dey — Spotify Overview">
+<a href="https://deepdey.pages.dev/spotify-overview">
+  <img src="https://deepdey.pages.dev/spotify-overview/github" alt="Deep Dey — Spotify Overview">
 </a>
 
 <h3>🎵 Spotify Main</h3>
 
-<a href="https://deep.qlynk.me/spotify-main">
-  <img src="https://deep.qlynk.me/spotify-main/github" alt="Deep Dey — Spotify Main">
+<a href="https://deepdey.pages.dev/spotify-main">
+  <img src="https://deepdey.pages.dev/spotify-main/github" alt="Deep Dey — Spotify Main">
 </a>
 
 ---
