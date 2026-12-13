@@ -172,6 +172,12 @@ I am building a path to the IIT dream not only through hard work and consistency
   <img src="https://deepdey.pages.dev/nowplaying/github" alt="Deep Dey — Now Playing">
 </a>
 
+<h3>☰ Queue</h3>
+
+<a href="https://deepdey.pages.dev/spotify-queue">
+  <img src="https://deepdey.pages.dev/spotify-queue/github" alt="Deep Dey — Queue">
+</a>
+
 <h3>🩷 Last Played Songs</h3>
 
 <a href="https://deepdey.pages.dev/last-played">
